@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ConstitutionNG" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.ConstitutionNG.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#046F45</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.ConstitutionNG</item>
+    </style>
+</resources>

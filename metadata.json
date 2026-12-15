@@ -1,0 +1,6 @@
+{
+  "name": "Constitution NG",
+  "description": "Offline-first Constitution of the Federal Republic of Nigeria 1999 (as altered) reader, FTS4 search, rights cards, and study tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

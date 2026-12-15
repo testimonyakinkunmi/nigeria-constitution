@@ -1,0 +1,58 @@
+[
+  {
+    "id": "alt_1",
+    "title": "First Alteration Act, 2010",
+    "assentDate": "2010 / Effective 16 July 2010",
+    "status": "VERIFIED_IN_TEXT",
+    "summary": "Strengthened INEC financial independence, revised election timelines, introduced acting presidential/governorship transmission clauses (ss. 145, 190), and expanded judicial jurisdiction provisions.",
+    "affectedSections": ["66", "69", "75", "76", "81", "84", "107", "110", "116", "132", "135", "137", "145", "156", "160", "178", "180", "182", "190", "200", "228", "251", "272", "Schedule 3"]
+  },
+  {
+    "id": "alt_2",
+    "title": "Second Alteration Act, 2010",
+    "assentDate": "2010 / Effective 29 November 2010",
+    "status": "VERIFIED_IN_TEXT",
+    "summary": "Adjusted pre-election and general election windows, overhauled Section 285 election petition timelines (180-day tribunal / 60-day appeal rules), substituted appellate jurisdiction (ss. 233, 239, 246), and substituted the Sixth Schedule.",
+    "affectedSections": ["76", "116", "132", "178", "233", "239", "246", "285", "Schedule 6"]
+  },
+  {
+    "id": "alt_3",
+    "title": "Third Alteration Act, 2010",
+    "assentDate": "2010 / Effective 4 March 2011",
+    "status": "VERIFIED_IN_TEXT",
+    "summary": "Established the National Industrial Court of Nigeria as a superior court of record (s. 6(5)(cc) and Part CC ss. 254A–254F) with exclusive labour/employment jurisdiction and corresponding judicial service adjustments.",
+    "affectedSections": ["6", "84", "240", "243", "254A", "254B", "254C", "254D", "254E", "254F", "287", "289", "292", "294", "295", "316", "Schedule 3"]
+  },
+  {
+    "id": "alt_4",
+    "title": "Fourth Alteration Acts, 2017 (Nos. 4, 9, 16, 21 & 27)",
+    "assentDate": "2018 (Gazetted Acts of 2017)",
+    "status": "VERIFIED_IN_TEXT",
+    "summary": "Reduced age qualifications ('Not Too Young To Run' — ss. 65, 106, 131), granted financial autonomy to State Houses of Assembly & Judiciaries (s. 121), empowered INEC to deregister non-performing parties (s. 225A), and limited tenure after completing another's term (ss. 137, 182).",
+    "affectedSections": ["65", "106", "121", "131", "134", "137", "179", "182", "225A", "285"]
+  },
+  {
+    "id": "alt_5_devolution",
+    "title": "Fifth Alteration Acts, 2023 — Devolution of Powers (16 Bills Assented)",
+    "assentDate": "17 March 2023",
+    "status": "VERIFIED_IN_TEXT",
+    "summary": "Transferred Railways, Electricity generation/transmission/distribution within states, and Correctional Services ('Prisons' renamed & moved) to the Concurrent Legislative List (Second Schedule).",
+    "affectedSections": ["Schedule 2"]
+  },
+  {
+    "id": "alt_5_governance",
+    "title": "Fifth Alteration Acts, 2023 — Governance, Food Security & Autonomy",
+    "assentDate": "17 March 2023",
+    "status": "VERIFIED_IN_TEXT",
+    "summary": "Added Right to Food Security policy directive (s. 16A), required ministerial/commissioner nominees within 60 days of oath (ss. 147, 192), mandated State Assembly & Judiciary financial autonomy (s. 121), regulated first legislative sittings (ss. 54, 96, 311), adjusted NICN procedure (s. 254F) and pre-election timelines (s. 285), and updated LGA names across First Schedule.",
+    "affectedSections": ["16", "16A", "54", "96", "121", "147", "192", "254F", "285", "311", "Schedule 1", "Schedule 3"]
+  },
+  {
+    "id": "alt_6_pending",
+    "title": "Sixth Alteration Act, 2026 — State Police Framework",
+    "assentDate": "Assented 8 December 2026 — Official Gazette Pending",
+    "status": "GAZETTE_PENDING",
+    "summary": "Assented by President Bola Ahmed Tinubu on 8 Dec 2026 after passage by NASS and all 36 State Assemblies to establish a dual Federal & State Police framework (moving policing to the Concurrent List with national minimum standards). Official Government Printer gazette text is not yet published; affected sections in this app display a cutoff notice.",
+    "affectedSections": ["84", "89", "121", "124", "129", "153", "157", "158", "160", "197", "201", "202", "204", "214", "215", "Schedule 2"]
+  }
+]
